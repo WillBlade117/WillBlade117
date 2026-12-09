@@ -25,6 +25,7 @@ Je me concentre sur les outils de pointe pour livrer des produits efficaces et d
 
 ## Me trouver
 - **Site Web** : [william-sart.fr](https://william-sart.fr)
+- **LinkedIn** : [linkedin.com/in/william-sart](https://www.linkedin.com/in/william-sart)
 - **Statut** : Développeur Web Indépendant basé à Gérardmer (Vosges), France.
 
 *Ouvert aux collaborations techniques.*
